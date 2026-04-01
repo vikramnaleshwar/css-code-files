@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: aquamarine;
+            width: 30%;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        p{
+            background-color: blue;
+            color: white;
+            padding: 20px;
+            transition: transform 0.5s linear;
+        }
+        p:hover{
+            /* transform: translate(30px,50px); */
+            /* transform: scale(2.2); */
+            /* transform: skew(45deg,50deg); */
+            transform: rotate(-360deg);
+        }
+        .ball{
+            background-color: red;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            animation: bonus 1.5s linear infinite;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+        @keyframes bonus{
+            0%{
+                top: 0px;
+            }
+            50%{
+
+                top: 180px;
+                transform: translate(50px) rotate(180deg) scale(1.4);
+            }
+            100%{
+                top: 0px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="container" >
+        <p>hello</p>
+    </div> -->
+    <div class="ball">
+        vikram
+    </div>
+</body>
+</html>
